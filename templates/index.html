@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CodeSheets Chatbot</title>
+    <link rel="stylesheet" href="static\static.css">
+        <!-- Browser Tab Logo -->
+    <link rel="icon" type="image/png" href="/static/one.ico">
+
+    <!-- <link rel="stylesheet" href="/static/style.css"> -->
+</head>
+<body>
+<!--logo -->
+<header class="top-header">
+    <div class="logo-area">
+        <img src="/static/Logo.png" alt="College Logo">
+        <div class="college-text">
+            <h1>CodeSheets College </h1>
+            <p>Excellence in Education</p>
+        </div>
+    </div>
+</header>
+<!-- ===== PAGE CONTENT START ===== -->
+
+<header class="hero">
+    <div class="hero-content">
+        <h1>Welcome to CodeSheets College</h1>
+        <p>Empowering Students with Knowledge, Skills & Values</p>
+        <button class="hero-btn">Explore Admissions</button>
+    </div>
+</header>
+
+<section class="section">
+    <h2>About Our College</h2>
+    <p class="section-text">
+        CodeSheets College is a premier institution offering quality education with
+        experienced faculty, modern infrastructure, and excellent placement opportunities.
+    </p>
+</section>
+
+<section class="section gray">
+    <h2>Courses Offered</h2>
+    <div class="card-container">
+        <div class="card">B.Tech</div>
+        <div class="card">M.Tech</div>
+        <div class="card">MBA</div>
+        <div class="card">MCA</div>
+        <div class="card">B.Sc</div>
+        <div class="card">M.Sc</div>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Why Choose Us?</h2>
+    <div class="card-container">
+        <div class="card">✔ Experienced Faculty</div>
+        <div class="card">✔ 90% Placement Record</div>
+        <div class="card">✔ Modern Labs</div>
+        <div class="card">✔ Scholarships Available</div>
+    </div>
+</section>
+
+
+<!-- Chatbot Button -->
+<div class="chat-btn" onclick="toggleChat()">💬</div>
+
+<!-- Chatbot Window -->
+<div class="chatbox" id="chatbox">
+    <div class="chat-header">
+        <span>🎓 College Assistant</span>
+        <button onclick="toggleChat()">✖</button>
+    </div>
+
+    <div class="chat-body" id="chat-body">
+        <div class="bot-msg">
+            Hello 👋<br>Ask me anything about admissions, courses, fees, etc.
+        </div>
+    </div>
+
+    <div class="chat-footer">
+        <input type="text" id="user-input" placeholder="Type your message..." />
+        <button onclick="sendMessage()">➤</button>
+    </div>
+</div>
+
+<script>
+function toggleChat() {
+    document.getElementById("chatbox").classList.toggle("show");
+}
+
+function sendMessage() {
+    let input = document.getElementById("user-input");
+    let message = input.value.trim();
+    if (message === "") return;
+
+    let chatBody = document.getElementById("chat-body");
+
+    chatBody.innerHTML += `<div class="user-msg">${message}</div>`;
+    chatBody.scrollTop = chatBody.scrollHeight;
+
+    fetch("/chat", {
+        method: "POST",
+        headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({message: message})
+    })
+    .then(res => res.json())
+    .then(data => {
+        chatBody.innerHTML += `<div class="bot-msg">${data.response}</div>`;
+        chatBody.scrollTop = chatBody.scrollHeight;
+    });
+
+    input.value = "";
+}
+</script>
+
+
+
+<footer class="footer">
+    <p>© 2025 CodeSheets College | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>

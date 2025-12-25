@@ -1,0 +1,159 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey", "good morning", "good evening"],
+      "responses": ["Hello! How can I assist you today?", "Hi! Welcome to our college."]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "goodbye", "see you", "thank you"],
+      "responses": ["Goodbye! Have a great day.", "Thanks for visiting. All the best!"]
+    },
+    {
+      "tag": "admission_process",
+      "patterns": ["admission process", "how to apply", "steps for admission"],
+      "responses": ["You can apply online through our official website by filling the admission form."]
+    },
+    {
+      "tag": "admission_dates",
+      "patterns": ["admission dates", "last date to apply", "application deadline"],
+      "responses": ["Admissions are open from June to August every year."]
+    },
+    {
+      "tag": "courses_offered",
+      "patterns": ["courses offered", "available courses", "degree programs"],
+      "responses": ["We offer B.Tech, M.Tech, MBA, MCA, B.Sc, and M.Sc programs."]
+    },
+    {
+      "tag": "eligibility",
+      "patterns": ["eligibility criteria", "who can apply", "admission eligibility"],
+      "responses": ["Eligibility depends on the course. Generally, a minimum of 50% in qualifying exams is required."]
+    },
+    {
+      "tag": "fee_structure",
+      "patterns": ["fee structure", "college fees", "tuition fees"],
+      "responses": ["Fees range from 60,000 Rupees to 1,20,000 Rupees per year depending on the course."]
+    },
+    {
+      "tag": "scholarship",
+      "patterns": ["scholarship", "financial aid", "fee concession"],
+      "responses": ["We offer merit-based and need-based scholarships for eligible students."]
+    },
+    {
+      "tag": "hostel",
+      "patterns": ["hostel facility", "college hostel", "hostel fees"],
+      "responses": ["Separate hostels for boys and girls are available with all basic facilities."]
+    },
+    {
+      "tag": "placements",
+      "patterns": ["placements", "placement record", "job opportunities"],
+      "responses": ["Our placement rate is over 90% with top companies visiting every year."]
+    },
+    {
+      "tag": "internship",
+      "patterns": ["internship", "industrial training", "summer internship"],
+      "responses": ["We encourage internships from the second year onwards."]
+    },
+    {
+      "tag": "faculty",
+      "patterns": ["faculty", "teachers", "professors"],
+      "responses": ["Our faculty members are highly qualified and experienced."]
+    },
+    {
+      "tag": "library",
+      "patterns": ["library", "books", "digital library"],
+      "responses": ["Our library has over 50,000 books and digital resources."]
+    },
+    {
+      "tag": "labs",
+      "patterns": ["labs", "laboratory facilities", "computer lab"],
+      "responses": ["Well-equipped labs are available for all departments."]
+    },
+    {
+      "tag": "campus",
+      "patterns": ["campus", "college environment", "infrastructure"],
+      "responses": ["Our campus is spread across 50 acres with modern infrastructure."]
+    },
+    {
+      "tag": "location",
+      "patterns": ["college location", "where is college", "college address"],
+      "responses": ["The college is located in the heart of the city with easy transport access."]
+    },
+    {
+      "tag": "contact",
+      "patterns": ["contact details", "phone number", "email address"],
+      "responses": ["You can contact us at +91-9876543210 or info@college.edu."]
+    },
+    {
+      "tag": "working_hours",
+      "patterns": ["college timing", "working hours", "college hours"],
+      "responses": ["College working hours are from 9:00 AM to 4:00 PM."]
+    },
+    {
+      "tag": "attendance",
+      "patterns": ["attendance policy", "minimum attendance", "attendance requirement"],
+      "responses": ["Students must maintain at least 75% attendance."]
+    },
+    {
+      "tag": "exams",
+      "patterns": ["exams", "examination pattern", "semester exams"],
+      "responses": ["We follow a semester-based examination system."]
+    },
+    {
+      "tag": "results",
+      "patterns": ["results", "exam results", "result declaration"],
+      "responses": ["Results are published on the college website after examinations."]
+    },
+    {
+      "tag": "events",
+      "patterns": ["events", "college fest", "cultural events"],
+      "responses": ["We conduct technical fests, cultural events, and sports meets annually."]
+    },
+    {
+      "tag": "sports",
+      "patterns": ["sports facilities", "games", "playground"],
+      "responses": ["We offer facilities for cricket, football, basketball, and indoor games."]
+    },
+    {
+      "tag": "clubs",
+      "patterns": ["clubs", "student clubs", "activities"],
+      "responses": ["Students can join technical, cultural, and social service clubs."]
+    },
+    {
+      "tag": "transport",
+      "patterns": ["transport", "bus facility", "college bus"],
+      "responses": ["College bus facilities are available from major city routes."]
+    },
+    {
+      "tag": "canteen",
+      "patterns": ["canteen", "food", "mess"],
+      "responses": ["The college canteen provides hygienic and affordable food."]
+    },
+    {
+      "tag": "ragging",
+      "patterns": ["ragging policy", "anti ragging", "ragging"],
+      "responses": ["Our college follows a strict anti-ragging policy."]
+    },
+    {
+      "tag": "documents",
+      "patterns": ["required documents", "documents for admission"],
+      "responses": ["You need mark sheets, ID proof, and passport-size photographs."]
+    },
+    {
+      "tag": "online_classes",
+      "patterns": ["online classes", "virtual learning", "e learning"],
+      "responses": ["Online classes are available when required."]
+    },
+    {
+      "tag": "covid_policy",
+      "patterns": ["covid rules", "covid guidelines"],
+      "responses": ["We follow all government COVID-19 safety guidelines."]
+    },
+    {
+      "tag": "principal",
+      "patterns": ["principal", "college head", "director"],
+      "responses": ["The college is headed by an experienced and reputed principal."]
+    }
+  ]
+}
